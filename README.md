@@ -1,1 +1,2 @@
-# germany-data-ai-journey
+# germany-data-ai-journey 
+Almanya Data & AI yol haritam
